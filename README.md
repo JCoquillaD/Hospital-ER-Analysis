@@ -62,8 +62,6 @@ This dashboard was developed to analyze emergency department performance and ans
 
 ### 📸 Dashboard Screenshot
 <img width="1142" height="696" alt="Consolidate View" src="https://github.com/user-attachments/assets/aa65ed45-9816-43bf-b6cf-664ae8e5256e" />
-![Uploading Consolidate View.png…]()
-<img width="1141" height="688" alt="Monthly View" src="https://github.com/user-attachments/assets/14bb3bf6-77cf-44f7-bf48-b24397296a19" />
 
 ### 📸 Consolidate View Screenshot
 ![Uploading Consolidate View.png…]()
